@@ -1,0 +1,42 @@
+{
+  "gateway": {
+    "url": "ws://localhost:18789",
+    "token": ""
+  },
+  "nodes": {
+    "cameras": [
+      {
+        "id": "iphone-living-room",
+        "location": "客厅",
+        "enabled": true
+      }
+    ]
+  },
+  "notifications": {
+    "telegram": {
+      "enabled": false,
+      "chatId": ""
+    },
+    "console": {
+      "enabled": true
+    }
+  },
+  "modes": {
+    "away": {
+      "enabled": true,
+      "autoDetect": true,
+      "sensitivity": "medium",
+      "motionThreshold": 0.3
+    },
+    "home": {
+      "enabled": true,
+      "sensitivity": "low",
+      "motionThreshold": 0.7
+    }
+  },
+  "ai": {
+    "enabled": false,
+    "provider": "openai",
+    "model": "gpt-4-vision-preview"
+  }
+}
